@@ -16,7 +16,7 @@
     "@lcp/sdk": "0.1.0"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
-    "wrangler": "4.161.0"
+    "typescript": "7.1.2",
+    "wrangler": "4.176.0"
   }
 }
